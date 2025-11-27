@@ -1,0 +1,19 @@
+{
+    "name": "fredikaputra/activity-logger",
+    "description": "Records comprehensive application activity within Laravel, automatically logging all internal framework events and providing dynamic observation for every application Eloquent model lifecycle.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "FredikaPutra\\ActivityLogger\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "I Putu Fredika Putra",
+            "email": "paulusfredika@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
